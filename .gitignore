@@ -1,0 +1,10 @@
+# compiled binaries
+hw-*/hw-*
+*.exe
+
+# macOS
+.DS_Store
+
+# editor
+.vscode/
+.idea/
