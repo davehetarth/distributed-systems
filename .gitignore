@@ -1,6 +1,14 @@
 # compiled binaries
-hw-*/hw-*
+albums-linux*
+hw-1a/hw-1a
+hw-1b/hw-1b
 *.exe
+
+# submission zips
+*.zip
+
+# private keys
+*.pem
 
 # macOS
 .DS_Store
