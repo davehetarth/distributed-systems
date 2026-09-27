@@ -13,13 +13,12 @@ def load_test(url, duration_seconds=DURATION):
     timestamps = []
     failures = 0
 
-    start_time = time.time()
     start_perf = time.perf_counter()
-    end_time = start_time + duration_seconds
+    end_time = start_perf + duration_seconds
 
     print(f"Starting load test against {url} for {duration_seconds}s...")
 
-    while time.time() < end_time:
+    while time.perf_counter() < end_time:
         try:
             t0 = time.perf_counter()
             response = requests.get(url, timeout=10)

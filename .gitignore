@@ -16,3 +16,10 @@ hw-1b/hw-1b
 # editor
 .vscode/
 .idea/
+
+# terraform
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
