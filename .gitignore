@@ -23,3 +23,4 @@ hw-1b/hw-1b
 *.tfstate.*
 .terraform/
 .terraform.lock.hcl
+*.tar.gz
