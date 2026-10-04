@@ -24,3 +24,8 @@ hw-1b/hw-1b
 .terraform/
 .terraform.lock.hcl
 *.tar.gz
+
+# hw-3
+hw-3/06-file/*.txt
+__pycache__/
+*.save
