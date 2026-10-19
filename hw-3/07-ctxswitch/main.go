@@ -22,7 +22,7 @@ func pingPong() time.Duration {
 	go func() {
 		defer wg.Done()
 		for i := 0; i < roundTrips; i++ {
-			ping <- struct{}{}
+			ping <- struct{}{} 
 			<-pong
 		}
 	}()

@@ -3,7 +3,7 @@ from locust import FastHttpUser, task, between
 
 
 class AlbumUser(FastHttpUser):
-    wait_time = between(0, 0)
+    wait_time = between(0.1, 0.5)
 
     @task(3)
     def get_albums(self):

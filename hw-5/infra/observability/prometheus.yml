@@ -1,0 +1,15 @@
+# Prometheus PULLS metrics — it scrapes /metrics on a schedule rather than
+# the app pushing to it. That is why the app needs no Prometheus config at
+# all: it just exposes an endpoint and does not know who reads it.
+
+global:
+  # 5s rather than the usual 15s: a Locust run is short, and a coarse
+  # interval would leave too few points to see the shape of the load.
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: 'product-api'
+    static_configs:
+      # "app" resolves via docker-compose's internal DNS to the app container.
+      - targets: ['app:8080']

@@ -265,6 +265,9 @@ func handleReduce(w http.ResponseWriter, r *http.Request) {
 	})
 }
 
+
+
+
 func topN(counts map[string]int, n int) []wordFreq {
 	all := make([]wordFreq, 0, len(counts))
 	for w, c := range counts {
