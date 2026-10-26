@@ -1,0 +1,13 @@
+# Provisioning file: wires Grafana to Prometheus on startup so the data
+# source does not have to be added by hand through the UI.
+
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    # "prometheus" is the compose service name, resolved by internal DNS.
+    url: http://prometheus:9090
+    isDefault: true
+    editable: true

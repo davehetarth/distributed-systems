@@ -1,0 +1,48 @@
+# Local observability stack: the Product API, Prometheus, and Grafana.
+#
+#   docker compose up --build
+#
+#   app         http://localhost:8080
+#   prometheus  http://localhost:9090
+#   grafana     http://localhost:3000   (admin / admin)
+#
+# Kept local rather than deployed to AWS: Prometheus service discovery and
+# storage on ECS is a separate project, and not the point of this exercise.
+
+services:
+  app:
+    build: ../src
+    container_name: product-api
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      # Enabled locally so the 500 path can be demonstrated. Not set on ECS.
+      - ENABLE_CHAOS=true
+
+  prometheus:
+    image: prom/prometheus:v2.53.0
+    container_name: prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+    depends_on:
+      - app
+
+  grafana:
+    image: grafana/grafana:11.1.0
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    environment:
+      # Dev convenience only. Never do this on anything reachable.
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
+    volumes:
+      - ./grafana-datasource.yml:/etc/grafana/provisioning/datasources/prometheus.yml:ro
+    depends_on:
+      - prometheus

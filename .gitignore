@@ -34,3 +34,6 @@ __pycache__/
 hw-4/data/*.txt
 hw-4/mapreduce/mapreduce
 hw-4/mapreduce/final.json
+
+# hw-6
+hw-6/infra/src/product-service
