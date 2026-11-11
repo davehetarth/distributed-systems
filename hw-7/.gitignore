@@ -1,0 +1,11 @@
+# compiled binaries
+src/order-service
+processor/order-processor
+lambda/bootstrap
+lambda/function.zip
+
+# terraform state and local config
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
