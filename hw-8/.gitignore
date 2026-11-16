@@ -1,0 +1,11 @@
+# compiled binaries
+src/cart-service
+
+# terraform state and local config — tfvars holds the DB password
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+
+# local scratch
+*.log

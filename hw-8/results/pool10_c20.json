@@ -1,0 +1,1252 @@
+[
+  {
+    "operation": "create_cart",
+    "response_time": 255.22,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.362
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 259.894,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.075
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 265.942,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.749
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 263.436,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.286
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 249.869,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.446
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 261.828,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.798
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 253.151,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.252
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 262.384,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.365
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 236.417,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.35
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 244.41,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 6.295
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 264.043,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.027
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 265.232,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.749
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 259.865,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.414
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 263.943,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.543
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 256.959,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.329
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 248.569,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.444
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 261.698,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.189
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 258.429,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.45
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 249.486,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.097
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 253.625,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.039
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 96.692,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 13.889
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 93.88,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.854
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 102.436,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.553
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 99.207,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.691
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 96.529,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.844
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 107.682,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.275
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 101.532,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.652
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 101.141,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.149
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 120.315,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.204
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 112.497,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.612
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 110.638,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.103
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 116.006,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.205
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 110.694,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.782
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 115.811,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.576
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 115.341,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.393
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 141.973,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 39.301
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 113.163,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.315
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 104.782,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.258
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 112.186,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.477
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 110.581,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.593
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 99.783,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.115
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 104.352,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.616
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 96.08,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.99
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 93.965,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.186
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 101.661,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.749
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 98.969,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.061
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 97.387,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.78
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 95.081,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.139
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 100.726,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.761
+  },
+  {
+    "operation": "create_cart",
+    "response_time": 101.407,
+    "success": true,
+    "status_code": 201,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.091
+  },
+  {
+    "operation": "add_items",
+    "response_time": 113.197,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 9.83
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.103,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.565
+  },
+  {
+    "operation": "add_items",
+    "response_time": 109.832,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.187
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.479,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 10.068
+  },
+  {
+    "operation": "add_items",
+    "response_time": 105.872,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.687
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.183,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 6.078
+  },
+  {
+    "operation": "add_items",
+    "response_time": 112.872,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.887
+  },
+  {
+    "operation": "add_items",
+    "response_time": 114.331,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.23
+  },
+  {
+    "operation": "add_items",
+    "response_time": 112.021,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 10.156
+  },
+  {
+    "operation": "add_items",
+    "response_time": 111.709,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.566
+  },
+  {
+    "operation": "add_items",
+    "response_time": 109.624,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.546
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.692,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 6.817
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.835,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 9.479
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.969,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.922
+  },
+  {
+    "operation": "add_items",
+    "response_time": 105.902,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.232
+  },
+  {
+    "operation": "add_items",
+    "response_time": 112.331,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 15.082
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.714,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.093
+  },
+  {
+    "operation": "add_items",
+    "response_time": 111.56,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 16.005
+  },
+  {
+    "operation": "add_items",
+    "response_time": 107.54,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.818
+  },
+  {
+    "operation": "add_items",
+    "response_time": 103.165,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 6.738
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.802,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.106
+  },
+  {
+    "operation": "add_items",
+    "response_time": 112.92,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.899
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.562,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.599
+  },
+  {
+    "operation": "add_items",
+    "response_time": 102.091,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.307
+  },
+  {
+    "operation": "add_items",
+    "response_time": 105.253,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.177
+  },
+  {
+    "operation": "add_items",
+    "response_time": 107.163,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.153
+  },
+  {
+    "operation": "add_items",
+    "response_time": 99.753,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.79
+  },
+  {
+    "operation": "add_items",
+    "response_time": 101.037,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.914
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.153,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.931
+  },
+  {
+    "operation": "add_items",
+    "response_time": 109.832,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.952
+  },
+  {
+    "operation": "add_items",
+    "response_time": 99.036,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.193
+  },
+  {
+    "operation": "add_items",
+    "response_time": 109.129,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.557
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.619,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 9.779
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.215,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 10.811
+  },
+  {
+    "operation": "add_items",
+    "response_time": 110.201,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 10.637
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.684,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.708
+  },
+  {
+    "operation": "add_items",
+    "response_time": 102.523,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.658
+  },
+  {
+    "operation": "add_items",
+    "response_time": 103.869,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.519
+  },
+  {
+    "operation": "add_items",
+    "response_time": 105.077,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 10.641
+  },
+  {
+    "operation": "add_items",
+    "response_time": 103.584,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 9.803
+  },
+  {
+    "operation": "add_items",
+    "response_time": 104.843,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.339
+  },
+  {
+    "operation": "add_items",
+    "response_time": 97.769,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.278
+  },
+  {
+    "operation": "add_items",
+    "response_time": 101.521,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 5.237
+  },
+  {
+    "operation": "add_items",
+    "response_time": 101.007,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.386
+  },
+  {
+    "operation": "add_items",
+    "response_time": 106.579,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 3.552
+  },
+  {
+    "operation": "add_items",
+    "response_time": 101.343,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 7.977
+  },
+  {
+    "operation": "add_items",
+    "response_time": 101.11,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.263
+  },
+  {
+    "operation": "add_items",
+    "response_time": 109.817,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 8.447
+  },
+  {
+    "operation": "add_items",
+    "response_time": 94.361,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.941
+  },
+  {
+    "operation": "add_items",
+    "response_time": 91.904,
+    "success": true,
+    "status_code": 204,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 4.319
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 92.657,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.951,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 91.493,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.551,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 98.876,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.481,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 97.776,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.903,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 95.726,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.796,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 94.223,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.469,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 92.427,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.611,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 101.364,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.555,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 98.532,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.588,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 97.688,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.836,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 100.079,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.361,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 96.646,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.649,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 94.228,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.027,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 99.021,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.821,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 96.428,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.661,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 99.585,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 2.207,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 96.324,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.869,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 91.274,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 0.86,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 92.314,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.04,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 94.287,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:29:59Z",
+    "db_ms": 1.696,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 359.777,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 270.949,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 211.539,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 78.359,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 206.54,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 72.281,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 140.517,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 45.289,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 134.857,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 50.127,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 204.239,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 103.671,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 137.663,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 45.941,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 194.266,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 72.328,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 112.893,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 20.008,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 194.773,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 77.209,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 293.962,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 195.676,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 507.056,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 404.514,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 505.159,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 402.213,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 195.058,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 78.492,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 196.95,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 91.061,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 502.542,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 405.114,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 192.331,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 78.303,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 627.39,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 528.609,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 502.621,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 404.102,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 501.694,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 404.044,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 249.387,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 166.312,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 217.572,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 131.474,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 439.097,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 52.292,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 425.976,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 48.845,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 195.714,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 101.085,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 151.154,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 57.586,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 236.587,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 144.006,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 236.368,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 134.637,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 149.581,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 59.365,
+    "item_count": 1
+  },
+  {
+    "operation": "get_cart",
+    "response_time": 146.866,
+    "success": true,
+    "status_code": 200,
+    "timestamp": "2026-11-16T00:30:00Z",
+    "db_ms": 57.255,
+    "item_count": 1
+  }
+]
