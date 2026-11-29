@@ -1,0 +1,6 @@
+# compiled binary
+src/kvstore
+
+# python caches
+tests/.pytest_cache/
+**/__pycache__/

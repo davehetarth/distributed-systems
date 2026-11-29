@@ -1,0 +1,142 @@
+# A five-node cluster on one machine, for development and for the unit tests.
+#
+# Two clusters are defined, both N=5:
+#
+#   lf1..lf5   Leader-Follower.  lf1 is the Leader and knows the four
+#              Followers; the Followers have no peers, because they never
+#              coordinate anything.
+#
+#   ll1..ll5   Leaderless.  Every node knows the other four, because any of
+#              them can become the Write Coordinator for a given request.
+#
+# Discoverability is handled by passing PEERS in at launch, which the
+# assignment explicitly permits. Compose's DNS resolves the service names, so
+# "lf2:8080" works from inside the network without any IP being hard-coded.
+#
+# Ports are published so the load tester and the unit tests can reach every
+# node individually — the tests have to read each Follower directly to observe
+# the inconsistency window.
+
+services:
+
+  # ------------------------------------------------ Leader-Follower cluster
+
+  lf1:
+    build: ./src
+    environment:
+      NODE_ID: lf1
+      ROLE: leader
+      PEERS: lf2:8080,lf3:8080,lf4:8080,lf5:8080
+      # Defaults to the first configuration (W=5, R=1). The load tester
+      # changes R and W at runtime via POST /config, so this is only a
+      # starting point.
+      W: "5"
+      R: "1"
+    ports: ["8101:8080"]
+
+  lf2:
+    build: ./src
+    environment:
+      NODE_ID: lf2
+      ROLE: follower
+      # Followers need the peer list too: a Follower serving /kv is a
+      # READ coordinator and must gather R copies. Without it, an R=5
+      # read here silently degrades to R=1 and returns stale data.
+      PEERS: lf1:8080,lf3:8080,lf4:8080,lf5:8080
+      W: "5"
+      R: "1"
+    ports: ["8102:8080"]
+
+  lf3:
+    build: ./src
+    environment:
+      NODE_ID: lf3
+      ROLE: follower
+      # Followers need the peer list too: a Follower serving /kv is a
+      # READ coordinator and must gather R copies. Without it, an R=5
+      # read here silently degrades to R=1 and returns stale data.
+      PEERS: lf1:8080,lf2:8080,lf4:8080,lf5:8080
+      W: "5"
+      R: "1"
+    ports: ["8103:8080"]
+
+  lf4:
+    build: ./src
+    environment:
+      NODE_ID: lf4
+      ROLE: follower
+      # Followers need the peer list too: a Follower serving /kv is a
+      # READ coordinator and must gather R copies. Without it, an R=5
+      # read here silently degrades to R=1 and returns stale data.
+      PEERS: lf1:8080,lf2:8080,lf3:8080,lf5:8080
+      W: "5"
+      R: "1"
+    ports: ["8104:8080"]
+
+  lf5:
+    build: ./src
+    environment:
+      NODE_ID: lf5
+      ROLE: follower
+      # Followers need the peer list too: a Follower serving /kv is a
+      # READ coordinator and must gather R copies. Without it, an R=5
+      # read here silently degrades to R=1 and returns stale data.
+      PEERS: lf1:8080,lf2:8080,lf3:8080,lf4:8080
+      W: "5"
+      R: "1"
+    ports: ["8105:8080"]
+
+  # ----------------------------------------------------- Leaderless cluster
+
+  ll1:
+    build: ./src
+    environment:
+      NODE_ID: ll1
+      ROLE: peer
+      PEERS: ll2:8080,ll3:8080,ll4:8080,ll5:8080
+      # W=N, R=1 — the configuration the assignment specifies. A read goes to
+      # whichever node received it and returns that node's own value, so a
+      # read arriving at a node the coordinator has not yet reached is stale.
+      W: "5"
+      R: "1"
+    ports: ["8201:8080"]
+
+  ll2:
+    build: ./src
+    environment:
+      NODE_ID: ll2
+      ROLE: peer
+      PEERS: ll1:8080,ll3:8080,ll4:8080,ll5:8080
+      W: "5"
+      R: "1"
+    ports: ["8202:8080"]
+
+  ll3:
+    build: ./src
+    environment:
+      NODE_ID: ll3
+      ROLE: peer
+      PEERS: ll1:8080,ll2:8080,ll4:8080,ll5:8080
+      W: "5"
+      R: "1"
+    ports: ["8203:8080"]
+
+  ll4:
+    build: ./src
+    environment:
+      NODE_ID: ll4
+      ROLE: peer
+      PEERS: ll1:8080,ll2:8080,ll3:8080,ll5:8080
+      W: "5"
+      R: "1"
+    ports: ["8204:8080"]
+
+  ll5:
+    build: ./src
+    environment:
+      NODE_ID: ll5
+      ROLE: peer
+      PEERS: ll1:8080,ll2:8080,ll3:8080,ll4:8080
+      W: "5"
+      R: "1"
+    ports: ["8205:8080"]

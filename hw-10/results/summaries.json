@@ -1,0 +1,594 @@
+[
+  {
+    "config": "w5r1",
+    "label": "Leader-Follower W=5 R=1 (write everywhere)",
+    "cluster": "lf",
+    "r": 1,
+    "w": 5,
+    "write_pct": 1,
+    "duration_s": 60,
+    "total": 49907,
+    "throughput_per_s": 831.78,
+    "reads": {
+      "count": 49415,
+      "avg": 2.11,
+      "p50": 1.77,
+      "p95": 4.57,
+      "p99": 6.76,
+      "max": 42.09,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 492,
+      "avg": 1016.08,
+      "p50": 1015.48,
+      "p95": 1023.06,
+      "p99": 1029.53,
+      "max": 1059.24
+    },
+    "read_write_gap_s": {
+      "count": 27255,
+      "p50": 2.306,
+      "p10": 0.15,
+      "p90": 17.69,
+      "within_1s": 34.6
+    },
+    "failures": 0
+  },
+  {
+    "config": "w5r1",
+    "label": "Leader-Follower W=5 R=1 (write everywhere)",
+    "cluster": "lf",
+    "r": 1,
+    "w": 5,
+    "write_pct": 10,
+    "duration_s": 60,
+    "total": 5531,
+    "throughput_per_s": 92.18,
+    "reads": {
+      "count": 4959,
+      "avg": 3.73,
+      "p50": 3.35,
+      "p95": 7.23,
+      "p99": 11.1,
+      "max": 21.73,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 572,
+      "avg": 1021.77,
+      "p50": 1020.54,
+      "p95": 1033.31,
+      "p99": 1041.07,
+      "max": 1047.04
+    },
+    "read_write_gap_s": {
+      "count": 2986,
+      "p50": 2.27,
+      "p10": 0.05,
+      "p90": 20.29,
+      "within_1s": 30.5
+    },
+    "failures": 0
+  },
+  {
+    "config": "w5r1",
+    "label": "Leader-Follower W=5 R=1 (write everywhere)",
+    "cluster": "lf",
+    "r": 1,
+    "w": 5,
+    "write_pct": 50,
+    "duration_s": 60,
+    "total": 1115,
+    "throughput_per_s": 18.58,
+    "reads": {
+      "count": 535,
+      "avg": 10.58,
+      "p50": 10.19,
+      "p95": 21.52,
+      "p99": 24.7,
+      "max": 29.18,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 580,
+      "avg": 1039.3,
+      "p50": 1040.55,
+      "p95": 1057.18,
+      "p99": 1062.56,
+      "max": 1072.51
+    },
+    "read_write_gap_s": {
+      "count": 328,
+      "p50": 2.122,
+      "p10": 0.02,
+      "p90": 19.95,
+      "within_1s": 25.9
+    },
+    "failures": 0
+  },
+  {
+    "config": "w5r1",
+    "label": "Leader-Follower W=5 R=1 (write everywhere)",
+    "cluster": "lf",
+    "r": 1,
+    "w": 5,
+    "write_pct": 90,
+    "duration_s": 60,
+    "total": 638,
+    "throughput_per_s": 10.63,
+    "reads": {
+      "count": 58,
+      "avg": 15.43,
+      "p50": 16.09,
+      "p95": 23.65,
+      "p99": 25.36,
+      "max": 25.36,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 580,
+      "avg": 1046.37,
+      "p50": 1047.4,
+      "p95": 1058.68,
+      "p99": 1063.07,
+      "max": 1067.73
+    },
+    "read_write_gap_s": {
+      "count": 31,
+      "p50": 7.355,
+      "p10": 1.04,
+      "p90": 32.51,
+      "within_1s": 9.7
+    },
+    "failures": 0
+  },
+  {
+    "config": "w1r5",
+    "label": "Leader-Follower W=1 R=5 (read everywhere)",
+    "cluster": "lf",
+    "r": 5,
+    "w": 1,
+    "write_pct": 1,
+    "duration_s": 60,
+    "total": 10061,
+    "throughput_per_s": 167.68,
+    "reads": {
+      "count": 9983,
+      "avg": 60.03,
+      "p50": 59.4,
+      "p95": 67.08,
+      "p99": 71.09,
+      "max": 79.96,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 78,
+      "avg": 7.07,
+      "p50": 6.69,
+      "p95": 12.56,
+      "p99": 19.6,
+      "max": 19.6
+    },
+    "read_write_gap_s": {
+      "count": 3048,
+      "p50": 5.361,
+      "p10": 0.81,
+      "p90": 23.5,
+      "within_1s": 12.5
+    },
+    "failures": 0
+  },
+  {
+    "config": "w1r5",
+    "label": "Leader-Follower W=1 R=5 (read everywhere)",
+    "cluster": "lf",
+    "r": 5,
+    "w": 1,
+    "write_pct": 10,
+    "duration_s": 60,
+    "total": 11677,
+    "throughput_per_s": 194.62,
+    "reads": {
+      "count": 10489,
+      "avg": 56.66,
+      "p50": 56.14,
+      "p95": 61.22,
+      "p99": 64.56,
+      "max": 72.86,
+      "stale": 15,
+      "stale_pct": 0.14
+    },
+    "writes": {
+      "count": 1188,
+      "avg": 4.5,
+      "p50": 3.94,
+      "p95": 8.83,
+      "p99": 11.22,
+      "max": 13.2
+    },
+    "read_write_gap_s": {
+      "count": 7166,
+      "p50": 1.619,
+      "p10": 0.14,
+      "p90": 17.46,
+      "within_1s": 40.8
+    },
+    "failures": 0
+  },
+  {
+    "config": "w1r5",
+    "label": "Leader-Follower W=1 R=5 (read everywhere)",
+    "cluster": "lf",
+    "r": 5,
+    "w": 1,
+    "write_pct": 50,
+    "duration_s": 60,
+    "total": 21556,
+    "throughput_per_s": 359.27,
+    "reads": {
+      "count": 10713,
+      "avg": 56.39,
+      "p50": 53.02,
+      "p95": 54.89,
+      "p99": 61.11,
+      "max": 10006.78,
+      "stale": 8,
+      "stale_pct": 0.07
+    },
+    "writes": {
+      "count": 10843,
+      "avg": 2.08,
+      "p50": 1.76,
+      "p95": 3.74,
+      "p99": 5.34,
+      "max": 18.97
+    },
+    "read_write_gap_s": {
+      "count": 9807,
+      "p50": 0.426,
+      "p10": 0.02,
+      "p90": 8.49,
+      "within_1s": 62.5
+    },
+    "failures": 0
+  },
+  {
+    "config": "w1r5",
+    "label": "Leader-Follower W=1 R=5 (read everywhere)",
+    "cluster": "lf",
+    "r": 5,
+    "w": 1,
+    "write_pct": 90,
+    "duration_s": 60,
+    "total": 8564,
+    "throughput_per_s": 142.73,
+    "reads": {
+      "count": 881,
+      "avg": 674.31,
+      "p50": 53.43,
+      "p95": 6286.04,
+      "p99": 10004.28,
+      "max": 10009.36,
+      "stale": 35,
+      "stale_pct": 3.97
+    },
+    "writes": {
+      "count": 7683,
+      "avg": 2.0,
+      "p50": 1.79,
+      "p95": 3.44,
+      "p99": 5.48,
+      "max": 23.55
+    },
+    "read_write_gap_s": {
+      "count": 791,
+      "p50": 0.23,
+      "p10": 0.02,
+      "p90": 12.0,
+      "within_1s": 65.7
+    },
+    "failures": 0
+  },
+  {
+    "config": "w3r3",
+    "label": "Leader-Follower W=3 R=3 (quorum)",
+    "cluster": "lf",
+    "r": 3,
+    "w": 3,
+    "write_pct": 1,
+    "duration_s": 60,
+    "total": 8933,
+    "throughput_per_s": 148.88,
+    "reads": {
+      "count": 8861,
+      "avg": 62.66,
+      "p50": 61.92,
+      "p95": 71.61,
+      "p99": 75.86,
+      "max": 105.11,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 72,
+      "avg": 619.57,
+      "p50": 620.05,
+      "p95": 631.25,
+      "p99": 638.5,
+      "max": 638.5
+    },
+    "read_write_gap_s": {
+      "count": 2709,
+      "p50": 6.791,
+      "p10": 0.92,
+      "p90": 23.37,
+      "within_1s": 10.7
+    },
+    "failures": 0
+  },
+  {
+    "config": "w3r3",
+    "label": "Leader-Follower W=3 R=3 (quorum)",
+    "cluster": "lf",
+    "r": 3,
+    "w": 3,
+    "write_pct": 10,
+    "duration_s": 60,
+    "total": 5213,
+    "throughput_per_s": 86.88,
+    "reads": {
+      "count": 4684,
+      "avg": 59.06,
+      "p50": 58.59,
+      "p95": 64.94,
+      "p99": 69.2,
+      "max": 84.7,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 529,
+      "avg": 614.58,
+      "p50": 613.63,
+      "p95": 624.63,
+      "p99": 629.02,
+      "max": 637.38
+    },
+    "read_write_gap_s": {
+      "count": 2800,
+      "p50": 2.731,
+      "p10": 0.27,
+      "p90": 18.76,
+      "within_1s": 29.6
+    },
+    "failures": 0
+  },
+  {
+    "config": "w3r3",
+    "label": "Leader-Follower W=3 R=3 (quorum)",
+    "cluster": "lf",
+    "r": 3,
+    "w": 3,
+    "write_pct": 50,
+    "duration_s": 60,
+    "total": 1785,
+    "throughput_per_s": 29.75,
+    "reads": {
+      "count": 897,
+      "avg": 57.84,
+      "p50": 56.93,
+      "p95": 61.89,
+      "p99": 68.13,
+      "max": 280.54,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 888,
+      "avg": 618.89,
+      "p50": 613.36,
+      "p95": 629.67,
+      "p99": 770.2,
+      "max": 857.59
+    },
+    "read_write_gap_s": {
+      "count": 561,
+      "p50": 1.769,
+      "p10": 0.12,
+      "p90": 18.64,
+      "within_1s": 38.0
+    },
+    "failures": 0
+  },
+  {
+    "config": "w3r3",
+    "label": "Leader-Follower W=3 R=3 (quorum)",
+    "cluster": "lf",
+    "r": 3,
+    "w": 3,
+    "write_pct": 90,
+    "duration_s": 60,
+    "total": 1062,
+    "throughput_per_s": 17.7,
+    "reads": {
+      "count": 98,
+      "avg": 59.43,
+      "p50": 58.4,
+      "p95": 67.66,
+      "p99": 82.0,
+      "max": 82.0,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 964,
+      "avg": 619.07,
+      "p50": 617.02,
+      "p95": 630.5,
+      "p99": 695.82,
+      "max": 721.08
+    },
+    "read_write_gap_s": {
+      "count": 66,
+      "p50": 1.311,
+      "p10": 0.09,
+      "p90": 19.18,
+      "within_1s": 45.5
+    },
+    "failures": 0
+  },
+  {
+    "config": "llw5r1",
+    "label": "Leaderless W=5 R=1",
+    "cluster": "ll",
+    "r": 1,
+    "w": 5,
+    "write_pct": 1,
+    "duration_s": 60,
+    "total": 49877,
+    "throughput_per_s": 831.28,
+    "reads": {
+      "count": 49383,
+      "avg": 1.98,
+      "p50": 1.62,
+      "p95": 4.31,
+      "p99": 6.26,
+      "max": 117.64,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 494,
+      "avg": 1020.87,
+      "p50": 1018.47,
+      "p95": 1033.28,
+      "p99": 1099.88,
+      "max": 1147.35
+    },
+    "read_write_gap_s": {
+      "count": 26032,
+      "p50": 2.489,
+      "p10": 0.17,
+      "p90": 17.93,
+      "within_1s": 29.9
+    },
+    "failures": 0
+  },
+  {
+    "config": "llw5r1",
+    "label": "Leaderless W=5 R=1",
+    "cluster": "ll",
+    "r": 1,
+    "w": 5,
+    "write_pct": 10,
+    "duration_s": 60,
+    "total": 5518,
+    "throughput_per_s": 91.97,
+    "reads": {
+      "count": 4958,
+      "avg": 3.92,
+      "p50": 3.18,
+      "p95": 8.6,
+      "p99": 15.22,
+      "max": 138.69,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 560,
+      "avg": 1042.74,
+      "p50": 1024.18,
+      "p95": 1069.96,
+      "p99": 1692.09,
+      "max": 1784.39
+    },
+    "read_write_gap_s": {
+      "count": 2891,
+      "p50": 2.188,
+      "p10": 0.07,
+      "p90": 18.28,
+      "within_1s": 29.6
+    },
+    "failures": 0
+  },
+  {
+    "config": "llw5r1",
+    "label": "Leaderless W=5 R=1",
+    "cluster": "ll",
+    "r": 1,
+    "w": 5,
+    "write_pct": 50,
+    "duration_s": 60,
+    "total": 1144,
+    "throughput_per_s": 19.07,
+    "reads": {
+      "count": 564,
+      "avg": 9.07,
+      "p50": 8.32,
+      "p95": 19.6,
+      "p99": 25.54,
+      "max": 30.68,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 580,
+      "avg": 1033.82,
+      "p50": 1033.2,
+      "p95": 1054.32,
+      "p99": 1066.82,
+      "max": 1075.77
+    },
+    "read_write_gap_s": {
+      "count": 343,
+      "p50": 2.099,
+      "p10": 0.02,
+      "p90": 20.91,
+      "within_1s": 31.5
+    },
+    "failures": 0
+  },
+  {
+    "config": "llw5r1",
+    "label": "Leaderless W=5 R=1",
+    "cluster": "ll",
+    "r": 1,
+    "w": 5,
+    "write_pct": 90,
+    "duration_s": 60,
+    "total": 634,
+    "throughput_per_s": 10.57,
+    "reads": {
+      "count": 54,
+      "avg": 13.34,
+      "p50": 13.17,
+      "p95": 21.21,
+      "p99": 27.6,
+      "max": 27.6,
+      "stale": 0,
+      "stale_pct": 0.0
+    },
+    "writes": {
+      "count": 580,
+      "avg": 1042.2,
+      "p50": 1040.68,
+      "p95": 1063.56,
+      "p99": 1087.17,
+      "max": 1098.51
+    },
+    "read_write_gap_s": {
+      "count": 28,
+      "p50": 1.071,
+      "p10": 0.01,
+      "p90": 20.85,
+      "within_1s": 25.0
+    },
+    "failures": 0
+  }
+]
