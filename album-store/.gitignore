@@ -1,0 +1,11 @@
+# compiled binary
+src/albumstore
+
+# terraform state and local config — tfvars holds the DB password
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+
+__pycache__/
